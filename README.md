@@ -4,6 +4,11 @@
 
 ![대시보드 화면](images/02-dashboard.png)
 
+## 시연 영상 (1분 15초)
+
+[▶ 시연 영상 보기 (MP4)](video/demo.mp4) — 샘플 데이터로 수요 예측, 주문 목록, 가격 비교, 이유 설명, 주문 문자 복사까지 보여 줍니다.
+영상을 다시 만들려면: `FFMPEG=ffmpeg경로 node tools/record_demo.js` (Playwright로 화면을 자동 조작해 녹화)
+
 ## 한눈에 보기
 
 동네 슈퍼마켓은 발주량을 경험에 의존해 정하는 경우가 많아 **많이 사면 버리고, 적게 사면 품절**이 납니다. 거래처마다 가격을 비교하기도 어렵습니다.
@@ -85,6 +90,7 @@ supermarket-ai-helper/
 ├─ js/app.js             화면 그리기
 ├─ data/                 샘플 CSV + data.js
 ├─ images/               참고 이미지 3장 + 캡션
+├─ video/demo.mp4        시연 영상
 ├─ tools/                샘플 데이터 생성기, 이미지 생성기, 그림 원본(HTML)
 ├─ ai-tools.md           AI 도구 활용 내역
 └─ SUBMISSION.md         신청서 칸별 붙여넣기용 텍스트
