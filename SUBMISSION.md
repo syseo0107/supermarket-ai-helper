@@ -21,7 +21,7 @@
 
 링크는 누구나 볼 수 있게 공유하고 심사가 끝날 때까지 유지해야 합니다. 링크를 만들지 못했다면 이 항목은 비워 둬도 됩니다(선택).
 
-**1행: GitHub Pages에 올렸을 때**
+**1행: 웹 프로토타입 (GitHub Pages 공개 완료)**
 
 | 칸 | 입력할 내용 |
 |---|---|
@@ -37,7 +37,13 @@
 | 다운로드 링크 (500자) | `https://drive.google.com/file/d/1UqZunSeWM7l0rx-nWbjtRFmqKOdePU-l/view?usp=drivesdk` (2026-12-13 업로드, 링크가 있는 모든 사용자 보기 가능) |
 | 비고 (100자) | `ZIP, 약 2MB, index.html 더블클릭으로 실행` |
 
-올릴 파일: `공모전/supermarket-ai-helper.zip`
+**3행: 원본 코드 저장소 (GitHub 공개 완료)**
+
+| 칸 | 입력할 내용 |
+|---|---|
+| 자료명 (100자) | `프로토타입 원본 코드 저장소(GitHub)` |
+| 다운로드 링크 (500자) | `https://github.com/syseo0107/supermarket-ai-helper` |
+| 비고 (100자) | `코드·샘플 데이터·이미지 생성 스크립트, 공개 저장소` |
 
 ---
 
