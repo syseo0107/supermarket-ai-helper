@@ -34,7 +34,7 @@
 | 칸 | 입력할 내용 |
 |---|---|
 | 자료명 (100자) | `프로토타입 원본 코드·샘플 데이터(CSV)·README` |
-| 다운로드 링크 (500자) | `https://drive.google.com/file/d/1UqZunSeWM7l0rx-nWbjtRFmqKOdePU-l/view?usp=drivesdk` (2026-12-13 업로드, 링크가 있는 모든 사용자 보기 가능) |
+| 다운로드 링크 (500자) | `https://drive.google.com/file/d/1IcJiYWrbBUBaiz2ibiesQbEi40_yYvlf/view?usp=drivesdk` (2026-12-13 업로드, 링크가 있는 모든 사용자 보기 가능) |
 | 비고 (100자) | `ZIP, 약 2MB, index.html 더블클릭으로 실행` |
 
 **3행: 원본 코드 저장소 (GitHub 공개 완료)**
