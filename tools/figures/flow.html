@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>서비스 흐름도</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="figure.css">
+<style>
+  .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 44px; margin-top: 44px; position: relative; }
+  .step { background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 24px 22px 22px; position: relative; display: flex; flex-direction: column; }
+  .step:not(:last-child)::after {
+    content: ""; position: absolute; right: -40px; top: 70px; width: 36px; height: 16px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='16'%3E%3Cpath d='M0 8h30M24 2l8 6-8 6' fill='none' stroke='%2317694a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center;
+  }
+  .step--final { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .num { font-family: var(--f-display); font-weight: 800; font-size: 15px; color: var(--brand); background: var(--brand-2); width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; }
+  .step--final .num { background: rgba(255,255,255,.18); color: #fff; }
+  .step h2 { font-size: 27px; font-weight: 800; margin: 14px 0 6px; line-height: 1.3; }
+  .lead { margin: 0; font-size: 16.5px; line-height: 1.55; color: var(--ink-2); min-height: 52px; }
+  .step--final .lead { color: #dcefe5; }
+  .io { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line); font-size: 15px; line-height: 1.6; }
+  .step--final .io { border-color: rgba(255,255,255,.3); }
+  .io dt { font-size: 13px; font-weight: 700; color: var(--ink-3); margin-top: 6px; }
+  .step--final .io dt { color: #b9e0cb; }
+  .io dd { margin: 0; }
+  .ex { margin-top: auto; padding-top: 16px; }
+  .ex p { margin: 0; background: var(--bg); border-radius: 12px; padding: 12px 14px; font-size: 15px; line-height: 1.55; }
+  .step--final .ex p { background: rgba(255,255,255,.12); }
+  .ex small { display: block; font-size: 12px; color: var(--ink-3); margin-bottom: 2px; font-weight: 600; }
+  .step--final .ex small { color: #b9e0cb; }
+  .loop { margin-top: 34px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; }
+  .band { border-radius: 18px; padding: 20px 24px; font-size: 16px; line-height: 1.6; }
+  .band h3 { font-size: 19px; font-weight: 700; margin: 0 0 6px; }
+  .band--loop { background: var(--brand-2); color: #0e4f36; }
+  .band--city { background: #fff; border: 2px dashed #b8c0c8; color: var(--ink-2); }
+  .band--city h3 { color: var(--ink); }
+  .pill { display: inline-block; padding: 2px 12px; border-radius: 999px; background: var(--bg); margin: 4px 6px 0 0; font-size: 14.5px; font-weight: 600; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <header class="fhead">
+    <div>
+      <p class="eyebrow">동네 슈퍼 AI 발주 도우미 · 서비스 흐름</p>
+      <h1>영수증에서 “오늘 주문할 것”까지, 사장님은 마지막에 확인만</h1>
+    </div>
+    <p class="legend"><span class="sw sw--solid"></span>프로토타입에서 동작 <span class="sw sw--dash"></span>실제 서비스에서 연결 예정</p>
+  </header>
+
+  <div class="flow">
+    <section class="step">
+      <span class="num">1</span>
+      <h2>영수증·매출 데이터</h2>
+      <p class="lead">가게 포스기·영수증에 이미 쌓인 기록을 모읍니다.</p>
+      <dl class="io"><dt>쓰는 데이터</dt><dd>영수증 줄(품목·수량·시각), 현재&nbsp;재고</dd></dl>
+      <div class="ex"><small>샘플 데이터</small><p>24개 품목, 14일, 영수증 1,022장</p></div>
+    </section>
+    <section class="step">
+      <span class="num">2</span>
+      <h2>수요 예측</h2>
+      <p class="lead">품목별로 내일 몇 개 팔릴지 계산합니다.</p>
+      <dl class="io"><dt>반영하는 것</dt><dd>요일, 날씨, 동네 행사·연말 모임</dd></dl>
+      <div class="ex"><small>예시 (비 오는 월요일)</small><p>컵라면 평소 13개 → 내일 15개</p></div>
+    </section>
+    <section class="step">
+      <span class="num">3</span>
+      <h2>발주 리스트</h2>
+      <p class="lead">재고와 예상 판매량을 비교해 주문량을 정합니다.</p>
+      <dl class="io"><dt>규칙</dt><dd>신선품은 하루치, 나머지는 이틀치 + 여유분, 박스 단위로 맞춤</dd></dl>
+      <div class="ex"><small>예시</small><p>두부 재고 3모 → 10모 주문 (품절 위험)</p></div>
+    </section>
+    <section class="step">
+      <span class="num">4</span>
+      <h2>가격 비교</h2>
+      <p class="lead">공급처 3곳의 같은 상품 매입가를 나란히 봅니다.</p>
+      <dl class="io"><dt>보여 주는 것</dt><dd>품목별 최저가, 한 곳에서 살 때와 나눠 살 때 합계</dd></dl>
+      <div class="ex"><small>예시 (샘플 가격)</small><p>최저가로 나눠 사면 11,690원 절약</p></div>
+    </section>
+    <section class="step step--final">
+      <span class="num">5</span>
+      <h2>사장님 확인</h2>
+      <p class="lead">이유 설명을 읽고, 수량을 고친 뒤 확정합니다.</p>
+      <dl class="io"><dt>결과</dt><dd>공급처별 주문 문자 복사 → <span style="white-space:nowrap">문자·카톡으로</span> 주문</dd></dl>
+      <div class="ex"><small>설명 문장 예시</small><p>“재고가 3모라 내일 하루치와 여유분을 채우려면 10모 주문하세요.”</p></div>
+    </section>
+  </div>
+
+  <div class="loop">
+    <div class="band band--loop">
+      <h3>↺ 매일 반복하며 가게에 맞춰집니다</h3>
+      내일의 실제 판매량이 다시 데이터로 쌓입니다. 프로토타입은 정해 둔 규칙으로 계산하고,
+      실제 서비스에서는 쌓인 데이터로 요일·날씨·행사 효과를 가게마다 새로 학습하는 것이 목표입니다.
+    </div>
+    <div class="band band--city">
+      <h3>도시 데이터 연결 (예정)</h3>
+      <span class="pill">기상 예보</span><span class="pill">지역 행사 일정</span><span class="pill">생활상권 데이터</span><span class="pill">공급처 가격표</span>
+    </div>
+  </div>
+
+  <p class="ffoot">숫자는 모두 프로토타입의 샘플 데이터 기준이며 실제 가게의 성과가 아닙니다.</p>
+</div>
+</body>
+</html>

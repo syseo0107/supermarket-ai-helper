@@ -1,0 +1,21 @@
+/* 참고 이미지 공통 스타일 (가로 1600px 기준) */
+:root {
+  --f-display: "Paperlogy", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --f-body: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --ink: #18212b; --ink-2: #4a5563; --ink-3: #6b7480; --line: #dcdad2;
+  --bg: #f3f2ec; --brand: #17694a; --brand-2: #e2f0e8;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: var(--f-body); color: var(--ink); background: #faf9f5; word-break: keep-all; font-variant-numeric: tabular-nums; }
+h1, h2, h3 { font-family: var(--f-display); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+p { text-wrap: pretty; }
+.frame { width: 1600px; padding: 56px 64px 44px; }
+.fhead { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+.eyebrow { margin: 0 0 8px; font-size: 18px; font-weight: 700; color: var(--brand); }
+.fhead h1 { font-size: 42px; font-weight: 800; line-height: 1.25; }
+.legend { margin: 0 0 6px; font-size: 15px; color: var(--ink-2); white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+.sw { display: inline-block; width: 28px; height: 16px; border-radius: 5px; }
+.sw--solid { border: 2px solid var(--line); background: #fff; }
+.sw--dash { border: 2px dashed #b8c0c8; background: #fff; margin-left: 12px; }
+.ffoot { margin: 26px 0 0; font-size: 14px; color: var(--ink-3); }

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>시범 운영 로드맵</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="figure.css">
+<style>
+  .timeline { margin-top: 46px; display: grid; grid-template-columns: 3fr 1.3fr 2.4fr; gap: 24px; }
+  .seg { position: relative; }
+  .seg .when { font-family: var(--f-display); font-weight: 700; font-size: 17px; color: var(--ink-2); margin-bottom: 10px; }
+  .seg .rail { height: 14px; border-radius: 7px; }
+  .seg--1 .rail { background: var(--brand); }
+  .seg--2 .rail { background: #c9852a; }
+  .seg--3 .rail { background: #2f5e9e; }
+  .cards { margin-top: 22px; display: grid; grid-template-columns: 3fr 1.3fr 2.4fr; gap: 24px; }
+  .card { display: flex; flex-direction: column; background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 26px 26px 24px; border-top-width: 8px; }
+  .card--1 { border-top-color: var(--brand); }
+  .card--2 { border-top-color: #c9852a; }
+  .card--3 { border-top-color: #2f5e9e; }
+  .stage { font-family: var(--f-display); font-weight: 800; font-size: 16px; letter-spacing: .02em; }
+  .card--1 .stage { color: var(--brand); } .card--2 .stage { color: #9a6214; } .card--3 .stage { color: #2f5e9e; }
+  .card h2 { font-size: 31px; font-weight: 800; margin: 4px 0 14px; line-height: 1.3; }
+  .card ul { margin: 0; padding: 0; list-style: none; }
+  .card li { font-size: 17px; line-height: 1.55; padding: 7px 0 7px 22px; position: relative; color: var(--ink-2); }
+  .card li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 8px; height: 8px; border-radius: 50%; background: currentColor; opacity: .55; }
+  .card li b { color: var(--ink); }
+  .metric { padding: 14px 0; border-bottom: 1px dashed var(--line); }
+  .metric:last-of-type { border-bottom: 0; }
+  .metric h3 { font-size: 21px; font-weight: 800; color: #7a4d0f; }
+  .metric p { margin: 4px 0 0; font-size: 15.5px; line-height: 1.5; color: var(--ink-2); }
+  .note { margin-top: 10px; font-size: 14.5px; line-height: 1.55; background: #fbf1e2; color: #6b4610; border-radius: 12px; padding: 10px 14px; }
+  .box { margin-top: auto; padding-top: 18px; }
+  .box > div { background: var(--bg); border-radius: 14px; padding: 14px 18px; font-size: 15.5px; line-height: 1.6; color: var(--ink-2); }
+  .box h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+  .steps { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .steps span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 2px 12px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+  .steps i { font-style: normal; color: var(--brand); font-weight: 700; }
+  .gate { margin-top: 26px; display: flex; gap: 18px; align-items: center; background: #fff; border: 2px dashed #b8c0c8; border-radius: 18px; padding: 18px 24px; font-size: 17px; color: var(--ink-2); }
+  .gate b { font-family: var(--f-display); color: var(--ink); font-size: 19px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <header class="fhead">
+    <div>
+      <p class="eyebrow">동네 슈퍼 AI 발주 도우미 · 시범 운영 로드맵 (계획)</p>
+      <h1>세종에서 작게 시작해 숫자로 확인하고, 부산으로 넓힙니다</h1>
+    </div>
+  </header>
+
+  <div class="timeline" aria-hidden="true">
+    <div class="seg seg--1"><div class="when">1~3개월</div><div class="rail"></div></div>
+    <div class="seg seg--2"><div class="when">4개월</div><div class="rail"></div></div>
+    <div class="seg seg--3"><div class="when">5개월부터</div><div class="rail"></div></div>
+  </div>
+
+  <div class="cards">
+    <section class="card card--1">
+      <p class="stage">1단계</p>
+      <h2>세종 시범 운영 3개월</h2>
+      <ul>
+        <li><b>동네 슈퍼마켓 5~10곳</b>과 함께 시작</li>
+        <li>가게에 이미 있는 <b>매출·영수증 기록</b>을 정리해 연결</li>
+        <li><b>발주 리스트 기능부터</b> 매일 사용, 사장님 확인 후 주문</li>
+        <li>시작 전 2주 동안 폐기·품절·발주 시간을 먼저 재서 <b>비교 기준</b> 마련</li>
+      </ul>
+      <div class="box"><div>
+        <h3>사장님의 하루 (시범 중)</h3>
+        <p class="steps" style="margin:0"><span>마감 후 재고 확인</span><i>→</i><span>주문 목록 자동 작성</span><i>→</i><span>이유 읽고 확인</span><i>→</i><span>공급처에 주문 문자</span></p>
+      </div></div>
+    </section>
+
+    <section class="card card--2">
+      <p class="stage">2단계</p>
+      <h2>검증</h2>
+      <div class="metric"><h3>폐기율</h3><p>버린 상품 금액 ÷ 매입 금액</p></div>
+      <div class="metric"><h3>품절률</h3><p>품절이 난 품목·날 수 ÷ 전체</p></div>
+      <div class="metric"><h3>발주 시간</h3><p>하루 주문 준비에 걸린 시간(분)</p></div>
+      <p class="note">시범 전과 후를 같은 방법으로 비교합니다. 목표치는 기준을 잰 뒤 가게와 함께 정합니다.</p>
+    </section>
+
+    <section class="card card--3">
+      <p class="stage">3단계</p>
+      <h2>부산 확산</h2>
+      <ul>
+        <li>검증 결과를 반영해 기능 보완</li>
+        <li><b>공급처 가격 비교</b> 기능을 본격 추가</li>
+        <li>부산 생활상권별 특성(관광지·주거지·시장 인근) 반영</li>
+        <li>슈퍼마켓에서 <b>편의점·반찬가게·동네 마트</b>로 확장 검토</li>
+      </ul>
+      <div class="box"><div>
+        <h3>세종에서 가져가는 것</h3>
+        데이터 정리 양식, 사장님 안내 자료, 검증 지표 측정 방법을 그대로 써서 새 가게도 같은 순서로 시작합니다.
+      </div></div>
+    </section>
+  </div>
+
+  <div class="gate">
+    <b>다음 단계로 넘어가는 조건</b>
+    <span>세 지표 중 개선이 확인되고, 참여한 사장님이 계속 쓰겠다고 답할 때 부산으로 확산합니다.</span>
+  </div>
+
+  <p class="ffoot">계획 단계의 일정이며, 기간과 참여 가게 수는 운영 여건에 따라 조정될 수 있습니다.</p>
+</div>
+</body>
+</html>
